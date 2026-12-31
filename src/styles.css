@@ -1002,6 +1002,23 @@ abbr[title] {
   color: var(--muted-dark);
 }
 
+/* En el móvil los botones van justo debajo del título, para que se vean sin bajar */
+@media (max-width: 600px) {
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero__subtitle,
+  .hero__highlights {
+    order: 1;
+  }
+
+  .hero__actions {
+    margin-top: 1.5rem;
+  }
+}
+
 @media (max-width: 560px) {
   .hero__actions .btn {
     flex: 1 1 100%;
@@ -2209,20 +2226,6 @@ a.contact-detail__value:hover {
 }
 
 @media (max-width: 600px) {
-  /* En el móvil los botones van justo debajo del título, para que se vean sin bajar */
-  .hero--page .hero__content {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .hero--page .hero__subtitle {
-    order: 1;
-  }
-
-  .hero--page .hero__actions {
-    margin-top: 1.5rem;
-  }
-
   .norm {
     grid-template-columns: 1fr;
   }
