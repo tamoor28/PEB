@@ -4,6 +4,7 @@ export default {
     breadcrumb: { label: 'Ruta de navegación', home: 'Inicio', services: 'Servicios' },
     eyebrow: 'Ingeniería · Barcelona',
     cta: 'Contacta con nosotros',
+    call: 'Llamar',
     city: 'Barcelona y provincia',
     labels: {
       when: 'Cuándo hace falta',
@@ -68,9 +69,9 @@ export default {
       ],
       short: 'Estudio del local, proyecto de actividad y tramitación con el ayuntamiento hasta que puedas abrir.',
       when: {
-        title: '¿Cuándo necesitas una licencia de actividad?',
+        title: '¿Cuándo necesitas una licencia de apertura o de actividad?',
         intro:
-          'Cualquier negocio que se desarrolle en un local necesita que el ayuntamiento lo autorice o tenga constancia de él. Estos son los casos más habituales:',
+          'Cualquier negocio que se desarrolle en un local necesita que el ayuntamiento lo autorice o tenga constancia de él. Es el trámite que mucha gente conoce como licencia de apertura. Estos son los casos más habituales:',
         items: [
           {
             title: 'Vas a abrir un negocio',
@@ -161,6 +162,10 @@ export default {
         },
       },
       faq: [
+        {
+          q: '¿La licencia de apertura es lo mismo que la licencia de actividad?',
+          a: 'Normalmente sí. Mucha gente llama así al permiso para abrir un negocio en un local; nosotros hablamos de licencia de actividad. Según el caso, el trámite puede ser una licencia, una comunicación previa o una declaración responsable. En el estudio previo te decimos cuál te corresponde.',
+        },
         {
           q: '¿Qué diferencia hay entre licencia, comunicación previa y declaración responsable?',
           a: 'Son formas distintas de tramitar la actividad según su riesgo y su tamaño. Con una declaración responsable o una comunicación previa, en general puedes empezar en cuanto la presentas con toda la documentación. La licencia se reserva a las actividades de más riesgo y hay que esperar a que el ayuntamiento la conceda.',

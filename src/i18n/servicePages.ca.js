@@ -4,6 +4,7 @@ export default {
     breadcrumb: { label: 'Ruta de navegació', home: 'Inici', services: 'Serveis' },
     eyebrow: 'Enginyeria · Barcelona',
     cta: 'Contacta amb nosaltres',
+    call: "Truca'ns",
     city: 'Barcelona i província',
     labels: {
       when: 'Quan cal',
@@ -68,9 +69,9 @@ export default {
       ],
       short: "Estudi del local, projecte d'activitat i tramitació amb l'ajuntament fins que puguis obrir.",
       when: {
-        title: "Quan necessites una llicència d'activitat?",
+        title: "Quan necessites una llicència d'obertura o d'activitat?",
         intro:
-          "Qualsevol negoci que es desenvolupi en un local necessita que l'ajuntament l'autoritzi o en tingui constància. Aquests són els casos més habituals:",
+          "Qualsevol negoci que es desenvolupi en un local necessita que l'ajuntament l'autoritzi o en tingui constància. És el tràmit que molta gent coneix com a llicència d'obertura. Aquests són els casos més habituals:",
         items: [
           {
             title: 'Obres un negoci',
@@ -161,6 +162,10 @@ export default {
         },
       },
       faq: [
+        {
+          q: "La llicència d'obertura és el mateix que la llicència d'activitat?",
+          a: "Normalment sí. Molta gent anomena així el permís per obrir un negoci en un local; nosaltres en diem llicència d'activitat. Segons el cas, el tràmit pot ser una llicència, una comunicació prèvia o una declaració responsable. A l'estudi previ et diem quin et correspon.",
+        },
         {
           q: 'Quina diferència hi ha entre llicència, comunicació prèvia i declaració responsable?',
           a: "Són maneres diferents de tramitar l'activitat segons el risc i la mida. Amb una declaració responsable o una comunicació prèvia, en general pots començar tan bon punt la presentes amb tota la documentació. La llicència es reserva a les activitats de més risc i cal esperar que l'ajuntament la concedeixi.",
