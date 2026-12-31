@@ -19,6 +19,7 @@ import {
   Layers,
   Lightbulb,
   MapPin,
+  Phone,
   PlugZap,
   Plus,
   ReceiptText,
@@ -34,6 +35,7 @@ import {
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { servicePageTexts } from '../i18n/servicePages.js'
 import { HOME, SERVICE_PAGES, pagePath } from '../data/pages.js'
+import { site, telHref } from '../data/site.js'
 import useReveal from '../hooks/useReveal.js'
 import Header from '../components/Header.jsx'
 import Process from '../components/Process.jsx'
@@ -139,6 +141,10 @@ export default function ServicePage() {
                 <a href="#contacto" className="btn btn--accent btn--lg">
                   {common.cta}
                   <ArrowRight size={18} aria-hidden="true" />
+                </a>
+                <a href={telHref(site.phones[0])} className="btn btn--ghost btn--lg">
+                  {common.call}
+                  <Phone size={18} aria-hidden="true" />
                 </a>
               </div>
             </div>
