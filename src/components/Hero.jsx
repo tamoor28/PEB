@@ -1,4 +1,5 @@
-import { ArrowRight, Check } from 'lucide-react'
+import { ArrowRight, Check, Phone } from 'lucide-react'
+import { site, telHref } from '../data/site.js'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 
 export default function Hero() {
@@ -22,8 +23,9 @@ export default function Hero() {
               {hero.ctaPrimary}
               <ArrowRight size={18} aria-hidden="true" />
             </a>
-            <a href="#servicios" className="btn btn--ghost btn--lg">
-              {hero.ctaSecondary}
+            <a href={telHref(site.phones[0])} className="btn btn--ghost btn--lg">
+              {hero.ctaCall}
+              <Phone size={18} aria-hidden="true" />
             </a>
           </div>
 
