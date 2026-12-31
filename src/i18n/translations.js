@@ -52,7 +52,7 @@ export const translations = {
       subtitle:
         'Somos PEB, un equipo de ingenieros mecánicos que redacta proyectos técnicos, tramita licencias de actividad y legaliza instalaciones de baja tensión, climatización, ventilación, fontanería y protección contra incendios. Nos ocupamos del papeleo para que tú te centres en tu negocio.',
       ctaPrimary: 'Contacta con nosotros',
-      ctaSecondary: 'Ver servicios',
+      ctaCall: 'Llamar',
       highlights: [
         'Trato directo con ingenieros',
         'Tramitación ante ayuntamientos y administración',
@@ -352,7 +352,7 @@ export const translations = {
       subtitle:
         "Som PEB, un equip d'enginyers mecànics que redacta projectes tècnics, tramita llicències d'activitat i legalitza instal·lacions de baixa tensió, climatització, ventilació, lampisteria i protecció contra incendis. Ens encarreguem de la paperassa perquè tu et puguis centrar en el teu negoci.",
       ctaPrimary: 'Contacta amb nosaltres',
-      ctaSecondary: 'Consulta els serveis',
+      ctaCall: "Truca'ns",
       highlights: [
         'Tracte directe amb enginyers',
         "Tramitació davant d'ajuntaments i l'administració",
